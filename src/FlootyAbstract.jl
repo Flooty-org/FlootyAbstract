@@ -32,7 +32,12 @@ export create_message, create_provider_instance, create_embedder, create_image_d
 export create_stream
 export set_inference_api_url
 export add_message!, clear_history!
-export AbstractSession, AbstractSessionManager, SessionStatus, SESSION_ACTIVE, SESSION_PAUSED, SESSION_CLOSED
+export AbstractSession, AbstractSessionLayer, AbstractSessionManager, SessionStatus, SESSION_ACTIVE, SESSION_PAUSED, SESSION_CLOSED
+export SessionLayerDescriptor, SessionChatHooks, SessionCommand, SessionLayerMeta
+export register_session_layer!, session_layer, session_layers, session_layer_for_session!
+export session_capabilities, session_asset_prefix, session_command!, session_close!, session_attach!, session_open!
+export register_session_layer_meta!, session_layer_meta, session_role, session_context_kind, session_providers
+export session_chat_turn!, session_start_chat!, session_stop_chat!
 export session_id, session_name, session_status, session_agents, session_workspace, session_context
 export session_created_at, session_updated_at, session_tools
 export create_session, create_session!, pause_session, resume_session, close_session, close_session!
@@ -66,6 +71,9 @@ export frontend_send, frontend_receive, frontend_handle_message
 export manager_start_core!, manager_stop_core!
 export manager_get_core, manager_list_cores, manager_running_cores
 export AbstractTransport, AbstractConnection
+export AbstractWebBridge, web_bind!, web_bind_raw!, web_eval!
+export AbstractSessionUI, ui_active_session_id, ui_set_active_session!, ui_resolve_session_id
+export ui_apply_ownership!, ui_push_assist!, ui_push_pending_assist!, ui_push_feedback!
 export start_listening, stop_transport
 export transport_send, transport_broadcast, transport_connections
 export connection_id, connection_is_connected, connection_remote_addr
