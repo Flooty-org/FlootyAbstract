@@ -5,7 +5,7 @@
 "Abstract base for persistence backends (JSON, Arrow, Database, etc.)"
 abstract type AbstractPersistenceBackend end
 
-"Marker for types that support persistence via StructTypes"
+"Marker for types that support persistence via StructUtils/JSON"
 abstract type AbstractPersistable end
 
 # Persistence interface functions

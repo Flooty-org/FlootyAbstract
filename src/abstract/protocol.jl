@@ -1,11 +1,6 @@
-using StructTypes
-
 abstract type AbstractProtocol end
 
 abstract type AbstractProtocolMessage end
-
-StructTypes.StructType(::Type{AbstractProtocolMessage}) = StructTypes.AbstractType()
-StructTypes.subtypekey(::Type{AbstractProtocolMessage}) = :type
 
 abstract type AbstractClientRequest <: AbstractProtocolMessage end
 
